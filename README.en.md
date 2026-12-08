@@ -1,33 +1,47 @@
 # OpenCode Artistic Themes
 
-[English](README.en.md) · [简体中文](README.md) · [Installation guide](docs/install.md)
+![YYG Design Studio · OpenCode Artistic Themes](docs/images/studio-banner.svg)
 
-Two independent animated themes for OpenCode Desktop. Sakura Night frames the welcome screen with flowering branches. Obsidian Court turns it into a vaulted council hall. Once you enter a working session, the large decorations give way to the native chat, editor, diff and terminal.
+[简体中文](README.md) · **English**　|　[Open GitHub Releases](https://github.com/YYG123421/opencode-artistic-themes/releases) · [Installation guide](docs/install.md)
 
-## Sakura Night V1.1
+**YYG Design Studio** drew two night scenes for OpenCode Desktop. Sakura Night frames the welcome page with flowering branches. Obsidian Court opens the same space into a vaulted council hall. Both pull the artwork back when you move into chat, code, or the terminal. Install either theme or keep both and switch between them in OpenCode’s native theme picker.
 
-![Sakura Night in the native desktop client](docs/images/sakura-night-welcome.png)
+## Sakura Night · V1.1
 
-A dark plum palette with a flowering branch in the upper corner, a smaller branch below, and slow petals in the margins. Use the desktop’s reduced-motion setting for a still composition. [Blossom detail](docs/images/sakura-night-blossoms.png)
+![Sakura Night running in OpenCode Desktop, with flowering branches framing the welcome page](docs/images/sakura-night-welcome.png)
 
-## Obsidian Court V1.0
+The challenge of drawing cherry blossoms at night is keeping each petal legible without lifting the brightness of the whole screen. A deep plum ground lets the distant branches recede. Muted pink catches the petal edges. The flower clusters gather in the upper right, balanced by a single slender branch in the lower left that leaves the interface open between them.
 
-![Obsidian Court in the native desktop client](docs/images/obsidian-court-welcome.png)
+![Detail from Sakura Night showing blossoms, half-open flowers, and buds on dark wood](docs/images/sakura-night-blossoms.png)
 
-Layered stone vaults, a rose window and a marble floor draw the eye down the central aisle. The palace is editable vector artwork. Chat keeps a small engraved seal in the header. [Floor inlay detail](docs/images/obsidian-court-inlay.png)
+*Branch detail.* Petals drift at different speeds near the edges. The full branches withdraw in working sessions. Enable reduced motion for a quieter view.
 
-The welcome images are crops of the running Windows application. Project and model fields are covered with opaque pixels. The detail images are native-resolution crops.
+**[Sakura Night release downloads](https://github.com/YYG123421/opencode-artistic-themes/releases)** · `Sakura-Night-1.1.0-Windows.zip` · [Browse the source and artwork](themes/sakura-night/)
 
-## Install on Windows
+## Obsidian Court · V1.0
 
-1. Open **Releases → Assets** in this repository and download either Windows ZIP, or both.
-2. Choose **Extract All** in File Explorer, then double-click **Install.cmd**. A normal Windows user account is sufficient.
-3. Reload the OpenCode window. Open **Settings → Appearance → Theme** and search for **Sakura Night** or **Obsidian Court**. Subsequent theme switches take effect immediately.
+![Obsidian Court running in OpenCode Desktop, with columns and velvet banners flanking the central aisle](docs/images/obsidian-court-welcome.png)
 
-Prebuilt packages work without Git, Node.js or npm. The [installation guide](docs/install.md) covers upgrades and removal. The tested environment is **Windows 11 x64 with OpenCode Desktop 2.4.5**. Other desktop versions and platforms are unverified. [Validation scope](docs/validation.md)
+From the nearest columns, a succession of pointed arches draws the eye toward the rose window at the far end. An antique-gold seal and dark velvet standards frame the central axis. Lines of brass in the marble floor carry the perspective to the bottom of the screen. The hall is drawn in editable local vector layers.
 
-## Source and credits
+![Detail from Obsidian Court showing a circular brass inlay set into the stone floor](docs/images/obsidian-court-inlay.png)
 
-[Sakura Night source](themes/sakura-night/) · [Obsidian Court source](themes/obsidian-court/) · [Changelog](CHANGELOG.md) · [FAQ](docs/faq.md)
+*Floor inlay detail.* A few motes of gold drift through the welcome page. Once a working session is open, a small seal occupies a gap in the title bar.
 
-**YYG** conceived the artwork, directed its design and accepted the finished themes. AI assisted with programming and vector drawing. Original code uses MIT. The proposed public license for the original artwork is CC BY 4.0, with attribution to YYG. See the [code license](LICENSE), [artwork scope](ARTWORK-LICENSE.md) and [third-party notices](THIRD-PARTY-NOTICES.md).
+**[Obsidian Court release downloads](https://github.com/YYG123421/opencode-artistic-themes/releases)** · `Obsidian-Court-1.0.0-Windows.zip` · [Browse the source and artwork](themes/obsidian-court/)
+
+All four gallery images are captures of the themes running in OpenCode Desktop. Private fields have been masked, and the detail views are crops at their original scale.
+
+## Download and install
+
+The collection’s first release, **v1.0.0**, is in preparation. When published, its **Assets** section will contain both Windows ZIPs and the `SHA256SUMS.txt` checksum file.
+
+1. **Choose a theme.** Open [GitHub Releases](https://github.com/YYG123421/opencode-artistic-themes/releases). Under **Assets**, download the ZIP named above for your theme, or download both.
+2. **Extract and install.** In Windows File Explorer, right-click each ZIP, select **Extract All**, and double-click **Install.cmd** inside the extracted folder. Use separate folders and keep them for the included **Uninstall.cmd**.
+3. **Select the theme in OpenCode.** Save any draft, choose **View → Reload**, then open **Settings → Appearance → Theme** and search for **Sakura Night** or **Obsidian Court**. Return to this picker any time to preview a theme, cancel a preview, or switch.
+
+The ZIPs include prebuilt plugins and install offline under a regular Windows account. The verified environment is **Windows 11 x64 with OpenCode Desktop 2.4.5**. [Installation, updates, and removal](docs/install.md) · [FAQ](docs/faq.md) · [Validation results](docs/validation.md) · [Changelog](CHANGELOG.md)
+
+## Credits and licensing
+
+**YYG of YYG Design Studio** conceived the artwork, directed the design, and approved the final result. AI assisted with development and vector drawing. The original code is licensed under MIT. YYG’s decision on a public license for the original artwork is pending. The third-party notices identify the OpenCode interface and upstream materials. [Code license](LICENSE) · [Artwork rights](ARTWORK-LICENSE.md) · [Third-party notices](THIRD-PARTY-NOTICES.md)

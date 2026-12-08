@@ -1,8 +1,8 @@
 # 首发文件清单 · Release inventory
 
-本页逐项列出首次提交的文件和另外上传到 GitHub Release 的附件。两个 ZIP 由仓库源文件构建，发布附件与 Git 源码分别管理。
+本页逐项列出首发版本在 Git 中的文件，以及随 GitHub Release 提供的三个附件。两个 ZIP 由仓库源文件构建。
 
-## Git 仓库 · 63 个文件
+## Git 仓库 · 64 个文件
 
 ### 仓库入口和许可证
 
@@ -24,6 +24,7 @@
 - [docs/images/obsidian-court-welcome.png](../../docs/images/obsidian-court-welcome.png)
 - [docs/images/sakura-night-blossoms.png](../../docs/images/sakura-night-blossoms.png)
 - [docs/images/sakura-night-welcome.png](../../docs/images/sakura-night-welcome.png)
+- [docs/images/studio-banner.svg](../../docs/images/studio-banner.svg)
 - [docs/install.md](../../docs/install.md)
 - [docs/release/Bilibili.md](../../docs/release/Bilibili.md)
 - [docs/release/FILELIST.md](../../docs/release/FILELIST.md)

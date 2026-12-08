@@ -12,15 +12,20 @@
 
 Choose one or both Windows ZIP files below. Extract each archive and double-click **Install.cmd**. Reload the OpenCode window, then choose a theme under **Settings → Appearance → Theme**. To remove a theme, switch away from it and use the same package’s **Uninstall.cmd**.
 
-| Windows download | Theme |
+| Asset | Theme / purpose |
 |---|---|
 | `Sakura-Night-1.1.0-Windows.zip` | 夜樱 · Sakura Night V1.1 |
 | `Obsidian-Court-1.0.0-Windows.zip` | 黑曜王庭 · Obsidian Court V1.0 |
+| `SHA256SUMS.txt` | SHA-256 checksums for both ZIPs / 两款安装包的校验值 |
 
 校验文件随 Release 一同提供。合集标签与单款主题版本分别编号。已验证 Windows 11 x64 和 OpenCode Desktop 2.4.5。美术构思、设计指导与验收由 YYG 完成，开发及绘图使用 AI 辅助。
 
-[中文说明](../../README.md) · [English](../../README.en.md) · [安装](../install.md) · [创作与署名](../../THIRD-PARTY-NOTICES.md)
+原创代码采用 MIT。两款主题美术的最终许可待 YYG 确认。首页横幅属于项目品牌视觉，其授权也需单独确认。Artwork licensing is pending YYG’s approval.
 
-## 维护者发布顺序
+[中文说明](https://github.com/YYG123421/opencode-artistic-themes/blob/main/README.md) · [English](https://github.com/YYG123421/opencode-artistic-themes/blob/main/README.en.md) · [安装](https://github.com/YYG123421/opencode-artistic-themes/blob/main/docs/install.md) · [署名](https://github.com/YYG123421/opencode-artistic-themes/blob/main/THIRD-PARTY-NOTICES.md)
 
-YYG 确认署名、许可、截图和附件清单后，创建仓库，推送已审查提交，将合集标签指向同一提交，再建立 GitHub Release。正文中的文档链接在 Release 编辑器中换为实际仓库链接，在 Assets 附上两个已校验 ZIP 和校验文件。最后从 Release 页面回读附件名和校验值，再填写 B 站简介中的仓库与版本链接。
+## 维护者保存私有草稿
+
+1. 进入仓库的 **Releases**。若已有 `v1.0.0` 草稿，打开它。首次创建时选择 **Draft a new release**，填写新标签 `v1.0.0`，目标选已复核的 `main` 提交。[Releases 页面](https://github.com/YYG123421/opencode-artistic-themes/releases)
+2. 使用上方标题和 Release notes，将表中的三个文件从同一批次的 `release-assets` 目录拖入附件区。等待三个文件全部完成后，选择 **Save draft**。
+3. 重新打开草稿，核对目标提交、附件文件名和校验值。保留私有仓库及草稿状态，后续公开时间、美术许可和对外宣传由 YYG 最终确认。
