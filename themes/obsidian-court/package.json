@@ -1,0 +1,10 @@
+{
+  "name": "obsidian-court-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "黑曜王庭 · Obsidian Court for OpenCode Desktop 2.4.5",
+  "exports": {
+    "./gui-experimental": "./gui-experimental.cjs"
+  }
+}

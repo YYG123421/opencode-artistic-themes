@@ -1,0 +1,76 @@
+/* Sakura Night 1.1. Each region is a clipped strip of empty space, with its own
+   container height for the falling distance. The V1 visibility clock samples
+   one transform track per petal, including its turn and foreshortening. */
+.sn-art {
+  position: absolute; inset: 0; overflow: hidden; overflow: clip;
+  pointer-events: none; user-select: none; contain: layout paint; container: sn-surface / size;
+  --sn-header-ink: url("branch-header.svg");
+}
+.sn-art, .sn-art * { pointer-events: none; }
+.sn-branch {
+  position: absolute; inset: -1px -1px auto auto; display: block;
+  width: min(29.8%, 265cqh); aspect-ratio: 600/230;
+  background: right top/contain no-repeat url("branch.svg");
+  transform-origin: 98% 2%; opacity: .97;
+  animation: sn-branch-air 11.8s ease-in-out -3s infinite alternate paused;
+}
+.sn-branch-lower {
+  position: absolute; display: block; inset: auto auto -1px -1px;
+  width: min(14.4%, 235cqh); aspect-ratio: 340/145;
+  background: left bottom/contain no-repeat url("branch-lower.svg"); opacity: .82;
+}
+.sn-petals { position: absolute; inset: 0; overflow: hidden; overflow: clip; }
+.sn-petals > i {
+  --s: 14px; --p: .66; --x: 13%; --fall: 36s; --delay: -10s;
+  --wind: -23px; --twist: 43deg; --angle: -19deg;
+  position: absolute; display: block; inset: 0 auto auto var(--x);
+  width: var(--s); aspect-ratio: 3/4; opacity: 0;
+  background: center/contain no-repeat var(--shape, url("petal-1.svg"));
+  animation: sn-drift var(--fall) linear var(--delay) infinite paused;
+}
+.sn-petals > i:nth-child(5n+2) { --shape: url("petal-2.svg"); }
+.sn-petals > i:nth-child(5n+3) { --shape: url("petal-3.svg"); }
+.sn-petals > i:nth-child(5n+4) { --shape: url("petal-4.svg"); }
+.sn-petals > i:nth-child(5n) { --shape: url("petal-5.svg"); }
+.sn-petals > i:nth-child(1)  { --x: 6%;  --s: 13px; --p: .53; --fall: 42s; --delay: -31s; --wind: 22px; }
+.sn-petals > i:nth-child(2)  { --x: 39%; --s: 18px; --p: .74; --fall: 32s; --delay: -8s; --wind: -36px; --twist: -52deg; }
+.sn-petals > i:nth-child(3)  { --x: 77%; --s: 19px; --p: .72; --fall: 29s; --delay: -17s; --wind: -41px; --angle: 32deg; }
+.sn-petals > i:nth-child(4)  { --x: 55%; --s: 12px; --p: .56; --fall: 40s; --delay: -35s; --wind: 21px; }
+.sn-petals > i:nth-child(5)  { --x: 20%; --s: 16px; --p: .66; --fall: 36s; --delay: -18s; --wind: 33px; --twist: -36deg; }
+.sn-petals > i:nth-child(6)  { --x: 69%; --s: 14px; --p: .59; --fall: 34s; --delay: -11s; --wind: -26px; }
+.sn-petals > i:nth-child(7)  { --x: 31%; --s: 12px; --p: .54; --fall: 44s; --delay: -8s; --wind: 26px; --angle: 56deg; }
+.sn-petals > i:nth-child(8)  { --x: 93%; --s: 18px; --p: .71; --fall: 31s; --delay: -23s; --wind: -30px; --twist: 51deg; }
+.sn-petals > i:nth-child(9)  { --x: 48%; --s: 13px; --p: .60; --fall: 39s; --delay: -23s; --wind: -33px; }
+.sn-petals > i:nth-child(10) { --x: 13%; --s: 17px; --p: .69; --fall: 30s; --delay: -11s; --wind: 38px; --angle: 54deg; }
+.sn-petals > i:nth-child(11) { --x: 84%; --s: 14px; --p: .63; --fall: 37s; --delay: -24s; --wind: -35px; --twist: -45deg; }
+.sn-petals > i:nth-child(12) { --x: 62%; --s: 15px; --p: .64; --fall: 42s; --delay: -16s; --wind: 18px; }
+.sn-art[data-zone="lower"] .sn-petals > i:nth-child(1) { --x: 18%; --s: 16px; --p: .66; --fall: 35s; --delay: -17s; --angle: -39deg; }
+.sn-art[data-zone="lower"] .sn-petals > i:nth-child(2) { --x: 43%; --s: 13px; --p: .60; --fall: 39s; --delay: -26s; --wind: 24px; }
+.sn-art[data-zone="lower"] .sn-petals > i:nth-child(3) { --x: 72%; --s: 19px; --p: .71; --fall: 32s; --delay: -9s; --wind: -35px; }
+.sn-art[data-zone="lower"] .sn-petals > i:nth-child(4) { --x: 89%; --s: 15px; --p: .61; --fall: 38s; --delay: -29s; --twist: -31deg; }
+
+@keyframes sn-branch-air { from { transform: rotate(-.22deg); } to { transform: rotate(.4deg); } }
+@keyframes sn-drift {
+  0% { transform: translate(0, -22px) rotate(var(--angle)) scaleX(.85); opacity: 0; }
+  9% { opacity: var(--p); }
+  22% { transform: translate(calc(var(--wind)*.63),calc(22cqh - 8px)) rotate(calc(var(--angle) + var(--twist))) scaleX(.66); }
+  49% { transform: translate(calc(var(--wind)*.21),49cqh) rotate(calc(var(--angle) - var(--twist)*.67)) scaleX(.98); }
+  78% { transform: translate(calc(var(--wind)*.96),77cqh) rotate(calc(var(--angle) + var(--twist)*.73)) scaleX(.64); }
+  93% { opacity: var(--p); }
+  100% { transform: translate(calc(var(--wind)*.82),calc(100cqh + 16px)) rotate(var(--angle)) scaleX(.87); opacity: 0; }
+}
+/* Evaluate actual content width, including the user's native desktop zoom. */
+.sn-petals > i:nth-child(n+8),
+.sn-art[data-zone="lower"] .sn-petals > i:nth-child(n+4) { display: none; }
+@media (min-width: 1180px) {
+  @container sn-surface (min-width: 940px) {
+    .sn-petals > i:nth-child(n+8),
+    .sn-art[data-zone="lower"] .sn-petals > i:nth-child(4) { display: block; }
+  }
+}
+@container sn-surface (max-width: 590px) {
+  .sn-art[data-zone="upper"] .sn-petals > i:nth-child(n+5),
+  .sn-art[data-zone="lower"] .sn-petals > i:nth-child(n+3) { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .sn-branch { animation: none; } .sn-petals { display: none; } }
+@media (forced-colors: active), print { .sn-art { display: none; } }

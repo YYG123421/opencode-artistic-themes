@@ -1,0 +1,8 @@
+{
+  "name": "sakura-night-studio",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "description": "夜樱 · Sakura Night for OpenCode Desktop 2.4.5",
+  "exports": { "./gui-experimental": "./gui-experimental.cjs" }
+}

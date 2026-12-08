@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="18" height="24" viewBox="0 0 18 24" fill="none">
+  <title>远处的暗紫瓣</title>
+  <defs>
+<linearGradient id="p" x1="25%" y1="0%" x2="67%" y2="100%"><stop offset="0%" stop-color="#AE93A7"/><stop offset="33%" stop-color="#957A94"/><stop offset="66%" stop-color="#826B83"/><stop offset="100%" stop-color="#705970"/></linearGradient>
+  </defs>
+<path d="M.7 20.6c3.5-5.2.2-11.3 4.7-15.3 2.8-2.3 6.8-2.8 9.8-2.6L14 5.4l2.9-.3c.3 3.6-1.3 6.8-4.2 9.1-4.3 3.1-8.9 2.7-12 6.4Z" fill="url(#p)"/>
+<path d="M1.8 19.6c3.1-3 6-3.6 9.5-6.4C8.5 14.4 5 15 1.8 19.6Z" fill="#AC90A7" opacity="0.79"/>
+</svg>

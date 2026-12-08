@@ -1,0 +1,67 @@
+/* Native surfaces */
+:scope {color-scheme:dark;background-color:#101218}
+[data-slot="vertical-tabs-mount"],[data-slot="vertical-tabs-sidebar"],[data-slot="titlebar-v2"] {background-color:#141722}
+[data-slot="titlebar-v2"] {box-shadow:inset 0 -1px #34313a}
+[data-slot="navigation-row"][data-selected] [data-slot="navigation-row-link"]{background:#382633;box-shadow:inset 2px 0 #a58b60}
+[data-slot="navigation-row"] [data-slot="navigation-row-link"]{transition:background-color .15s ease}
+[data-component="composer"]{background-color:#191b25;box-shadow:inset 0 0 0 1px #665746}
+[data-component="composer"]:focus-within{outline:1px solid #958261;outline-offset:-1px}
+[data-component="button-v2"][data-variant="submit"],[data-component="icon-button-v2"]:is([data-variant="contrast"],[data-variant="submit"]){background:#554839!important;color:#ded9d2!important}
+[data-component="new-session"],[data-slot="home-panel"],main .bg-v2-background-bg-base:has(> .m-auto.text-center),[data-slot="session-header-gap"]{position:relative;isolation:isolate}
+[data-slot="session-header-gap"]{overflow:hidden}
+[data-slot="home-panel"]{padding-block:clamp(57px,13vh,110px) clamp(22px,7vh,66px)}
+/* The scene is a noninteractive child behind native content. Center placement is
+   determined by the native composer. Banners and dust live inside separate wings. */
+.oc-court-scene{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none;user-select:none;container-type:size;isolation:isolate;--oc-gilt:#bca17b}
+.oc-court-scene *{pointer-events:none;box-sizing:border-box}
+.oc-court-hall,.oc-court-floor,.oc-court-wing,.oc-court-identity,.oc-court-motto,.oc-court-lamp,.oc-court-standard,.oc-court-dust,.oc-court-seal{position:absolute;display:block}
+/* All four plates share a vanishing point and vector coordinate system.
+   Render at the native pixel density. Narrow windows crop the side aisles
+   symmetrically so the crown, glass and piers keep their proportions. */
+.oc-court-hall{inset:0;background:#101218 url("art/obsidian-nave.svg") center center / cover no-repeat}
+.oc-court-floor{width:47%;height:16%;left:26.5%;bottom:2.4%;background:url("art/floor.svg") center center/contain no-repeat;opacity:.72}
+.oc-court-wing{inset:0 auto 0 2%;width:19%}
+.oc-court-wing[data-oc-court-side="right"]{left:auto;right:2%}
+.oc-court-standard{width:clamp(38px,9.6cqw,142px);height:33%;top:.8%;left:42%;transform:translateX(-50%);background:url("art/banner.svg") center top/contain no-repeat;transform-origin:50% 2%;animation:oc-court-drape 15.7s ease-in-out infinite alternate}
+.oc-court-wing[data-oc-court-side="right"] .oc-court-standard{left:58%;animation-delay:-9s;animation-duration:17.4s}
+.oc-court-lamp{width:32%;height:6%;left:28%;top:61%;background:radial-gradient(ellipse,#aa784029,transparent 69%);animation:oc-court-candle 13s ease-in-out infinite alternate}
+.oc-court-wing[data-oc-court-side="right"] .oc-court-lamp{animation-delay:-7s}
+.oc-court-dust{width:var(--oc-size);height:var(--oc-size);left:var(--oc-x);top:var(--oc-y);border-radius:50%;background:#d5b886;opacity:var(--oc-alpha);animation:oc-court-mote var(--oc-life) ease-in-out var(--oc-phase) infinite alternate}
+.oc-court-identity{left:50%;top:1.8%;height:22%;width:min(66%,620px);transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;color:#c9b28a}
+/* A fixed veil underneath the engraved header quiets the highlights in the
+   stained glass. Its bounds end above the original OpenCode wordmark. */
+.oc-court-scene:is([data-oc-court-zone="welcome"],[data-oc-court-zone="landing"]) .oc-court-identity::before{
+  content:"";position:absolute;inset:-4% -5% -3%;z-index:-1;
+  background:radial-gradient(ellipse 56% 73% at 50% 64%,#12121ae3 0%,#15151eb3 41%,#15151e54 71%,transparent 100%);
+}
+.oc-court-arms{display:block;width:clamp(68px,18cqh,164px);height:65%;max-height:137px;flex:0 1 auto;position:relative;background:url("art/crest.svg") center center/contain no-repeat}
+.oc-court-arms::after{content:"";position:absolute;left:45%;top:33%;width:12%;height:1.2px;background:linear-gradient(90deg,transparent,#c6ab7d,transparent);opacity:0;animation:oc-court-glint 34s -14s ease-in-out infinite}
+.oc-court-legend{text-align:center}
+.oc-court-title,.oc-court-subtitle,.oc-court-motto{display:block;font-family:Georgia,"Times New Roman","Songti SC",SimSun,serif;font-weight:400;line-height:1.15}
+.oc-court-title{font-size:clamp(18px,min(3.6cqh,3.4cqw),41px);letter-spacing:.155em;text-indent:.155em;color:#c9b28a}
+.oc-court-subtitle{font-size:clamp(10px,1.56cqh,15px);letter-spacing:.28em;color:#c3ac89;margin-top:4px}
+.oc-court-motto{inset:auto 0 2%;text-align:center;font-size:clamp(8px,1.15cqh,12px);letter-spacing:.25em;color:#aa9578}
+.oc-court-scene[data-oc-court-zone="gap"]{z-index:0}
+.oc-court-seal{inset:8% 3px 8% auto;width:min(68px,95%);background:url("art/seal.svg") center right / contain no-repeat;opacity:.9}
+/* Archives keep the real searchable list in an opaque reading field. */
+.oc-court-scene[data-oc-court-zone="home"] .oc-court-hall{opacity:.51;mask-image:linear-gradient(180deg,#000,transparent 25%,transparent 80%,#000)}
+.oc-court-scene[data-oc-court-zone="home"] .oc-court-wing{width:10%;opacity:.63}
+.oc-court-scene[data-oc-court-zone="home"] .oc-court-standard{height:12%;width:52%}
+.oc-court-scene[data-oc-court-zone="home"] .oc-court-identity{top:.4%;height:clamp(52px,12vh,102px);flex-direction:row;gap:clamp(5px,1vw,14px)}
+.oc-court-scene[data-oc-court-zone="home"] .oc-court-arms{height:90%;width:clamp(55px,10cqh,98px)}
+.oc-court-scene[data-oc-court-zone="home"] .oc-court-title{font-size:clamp(18px,2.95cqh,31px)}
+.oc-court-scene[data-oc-court-zone="home"] .oc-court-subtitle{text-align:left}
+.oc-court-scene[data-oc-court-zone="home"] .oc-court-floor{height:5%;bottom:1%;left:71%;width:24%;opacity:.36}
+.oc-court-scene[data-oc-court-zone="home"] .oc-court-motto{bottom:2.3%}
+@keyframes oc-court-mote{0%{transform:translate(0,10px);opacity:calc(var(--oc-alpha)*.48)}55%{transform:translate(calc(var(--oc-dx)*.3),calc(var(--oc-dy)*.6));opacity:var(--oc-alpha)}100%{transform:translate(var(--oc-dx),var(--oc-dy));opacity:calc(var(--oc-alpha)*.65)}}
+@keyframes oc-court-drape{from{transform:translateX(-50%) skewX(-.32deg) scaleX(.992)}to{transform:translateX(-50%) skewX(.32deg) scaleX(1.007)}}
+@keyframes oc-court-candle{from{opacity:.3}to{opacity:.76}}
+@keyframes oc-court-glint{0%,74%,81%,100%{opacity:0;transform:translateX(-3px)}77%{opacity:.46;transform:translateX(2px)}}
+/* A single clock advances these CSS tracks only on visible, enabled surfaces. */
+.oc-court-scene *,.oc-court-scene *::after{animation-play-state:paused}
+@container(max-width:1100px){.oc-court-dust:nth-last-child(-n+2){display:none}}
+@container(max-width:660px){.oc-court-dust:nth-last-child(-n+4){display:none}.oc-court-wing{width:14%}.oc-court-standard{height:25%}.oc-court-title{letter-spacing:.11em}.oc-court-motto{font-size:8px;letter-spacing:.15em}}
+@container(max-height:460px){.oc-court-subtitle{font-size:9px;margin-top:1px}.oc-court-identity{flex-direction:row;gap:7px}.oc-court-arms{width:50px}.oc-court-title{font-size:16px}.oc-court-motto{display:none}}
+:scope[data-motion="reduce"] .oc-court-scene *,:scope[data-motion="reduce"] .oc-court-scene *::after{animation:none!important}
+@media(prefers-reduced-motion:reduce){.oc-court-scene *,.oc-court-scene *::after{animation:none!important}[data-slot="navigation-row-link"]{transition:none}}
+@media(forced-colors:active){.oc-court-scene{display:none}[data-slot="home-panel"]{padding-block:0}:scope{color-scheme:light dark}}

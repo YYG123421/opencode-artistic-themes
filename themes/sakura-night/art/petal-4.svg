@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="18" height="24" viewBox="0 0 18 24" fill="none">
+  <title>花心向风</title>
+  <defs>
+<linearGradient id="p" x1="25%" y1="0%" x2="67%" y2="100%"><stop offset="0%" stop-color="#CBA9B6"/><stop offset="33%" stop-color="#B98F9F"/><stop offset="66%" stop-color="#A27A90"/><stop offset="100%" stop-color="#89677C"/></linearGradient>
+  </defs>
+<path d="M10.2 22.9C7.9 18.9 3 18.6 1.1 13.3-1 8.3.4 4.4 3.6 2.7c1.8-.8 3.3 1.4 4.2 2.9C9.4 3.2 10.2 1.4 12 .9c2.1.3 4.9 4.9 4.9 8.8.1 4.8-3.4 10.2-6.7 13.2Z" fill="url(#p)"/>
+<path d="M9.9 22.2c-1-5.1-5.3-8.1-6.6-12.4-.8-2.8-.5-5.5.6-6.7.2 4.9 1.8 8 4.5 11 1.7 2.4 2.6 5.5 1.5 8.1Z" fill="#D2AAB5" opacity="0.79"/>
+</svg>

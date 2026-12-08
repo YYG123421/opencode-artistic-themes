@@ -1,0 +1,63 @@
+/* Native tokens handle menus, notifications, settings, syntax and semantic states. */
+:scope { color-scheme: dark; background-color: #161218 !important; }
+[data-slot="home-panel"], [data-component="new-session"], [data-slot="session-header-gap"] {
+  position: relative;
+}
+/* Two bounded margins surround the home scroll view. Long project lists scroll inside it. */
+[data-slot="home-panel"] {
+  --sn-top: clamp(46px, min(12vw, 17.5vh), 250px);
+  --sn-foot: clamp(22px, min(6.7vw, 9vh), 132px);
+  padding-block: var(--sn-top) var(--sn-foot);
+}
+.sn-art[data-site="home"][data-zone="upper"] { inset: 0 0 auto; height: var(--sn-top); }
+.sn-art[data-site="home"][data-zone="lower"] { inset: auto 0 0; height: var(--sn-foot); }
+/* A welcome panel has a real composer at 25.375%. The lower art starts below the
+   whole composer, its buttons and location row even after the draft grows. */
+.sn-art:is([data-site="welcome"],[data-site="landing"])[data-zone="upper"] {
+  inset: 0 0 auto; height: 24%;
+}
+.sn-art:is([data-site="welcome"],[data-site="landing"])[data-zone="lower"] {
+  inset: max(71%, var(--sn-content-end, 71%)) 0 0; height: auto;
+}
+/* Native onboarding hints and the wordmark's optional play mode take priority. */
+:is([data-component="new-session"],[data-slot="home-panel"]):has([data-component="new-session-tip"][data-visible="true"]) > .sn-art[data-zone="lower"] { visibility: hidden; }
+.sn-art[data-zone="upper"]:not([data-site="gap"]) {
+  background: radial-gradient(ellipse farthest-side at 100% 0%, #37243368 0%, #2d1d2933 53%, transparent 100%)
+    right top / 38% 100% no-repeat;
+}
+.sn-art[data-zone="lower"] {
+  background: radial-gradient(ellipse farthest-side at 0% 100%, #3b27354a 0%, #2a1d2922 55%, transparent 100%)
+    left bottom / 27% 100% no-repeat;
+}
+[data-slot="session-header-gap"] { overflow: hidden; }
+.sn-art[data-site="gap"] .sn-branch {
+  inset: 50% 0 auto auto; transform: translateY(-50%); width: min(95%, 112px, 480cqh);
+  aspect-ratio: 180/34; background-image: var(--sn-header-ink); opacity: .79; animation: none;
+}
+[data-slot="navigation-row"] [data-slot="navigation-row-link"] {
+  transition: background-color 125ms ease, color 125ms ease;
+}
+[data-slot="navigation-row"][data-selected] [data-slot="navigation-row-link"] {
+  background-color: #493042; box-shadow: inset 2px 0 #996d88;
+}
+[data-slot="vertical-tabs-mount"], [data-slot="titlebar-v2"] { background-color: #1b1620; }
+[data-component="composer"] { background-color: #201925; }
+[data-component="composer"]:focus-within { outline: 1px solid #805e79; outline-offset: -1px; }
+[data-component="button-v2"][data-variant="submit"],
+[data-component="icon-button-v2"]:is([data-variant="submit"],[data-variant="contrast"]) {
+  background-image: none !important; background-color: #80516e !important;
+  color: #f2eaf1 !important; text-shadow: none !important;
+}
+@media (max-width: 700px) { [data-slot="home-panel"] { --sn-top: 48px; --sn-foot: 29px; } }
+@media (max-height: 480px) {
+  [data-slot="home-panel"] { --sn-top: 39px; --sn-foot: 18px; }
+  .sn-art[data-site="home"][data-zone="lower"] .sn-petals { display: none; }
+}
+:scope[data-motion="reduce"] .sn-branch { animation: none; }
+:scope[data-motion="reduce"] .sn-petals { display: none; }
+@media (prefers-reduced-motion: reduce) { [data-slot="navigation-row-link"] { transition: none; } }
+@media (forced-colors: active) {
+  :scope { background-color: Canvas !important; color-scheme: light dark; }
+  [data-slot="home-panel"] { padding-block: 0; }
+  [data-slot="navigation-row"][data-selected] [data-slot="navigation-row-link"] { outline: 1px solid Highlight; }
+}

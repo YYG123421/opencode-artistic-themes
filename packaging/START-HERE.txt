@@ -1,0 +1,9 @@
+OpenCode Artistic Themes / YYG
+
+先完整解压 ZIP。双击 Install.cmd，然后在 OpenCode Desktop 的“设置 → 外观 → 主题”中选择本主题。同一安装程序也能更新之前安装的版本。
+如需卸载，先在 OpenCode 切到另一主题，再双击 Uninstall.cmd。若列表没有立即更新，保存工作后使用客户端菜单重新加载窗口。
+无需管理员权限。出现同名目录冲突或已被手工编辑的文件时，安装器会停止并保留该目录。请阅读 docs/install.md。
+
+Extract the entire ZIP, then double-click Install.cmd. Open Settings > Appearance > Theme in OpenCode Desktop to choose the theme. To update, run Install.cmd from the new ZIP.
+To uninstall, switch to another theme and double-click Uninstall.cmd. If the list is stale, save your work and reload the app window from its menu.
+No administrator access is required. See docs/install.md if an existing folder conflicts or an installed file was edited.

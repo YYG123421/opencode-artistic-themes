@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="18" height="24" viewBox="0 0 18 24" fill="none">
+  <title>月下散瓣</title>
+  <defs>
+<linearGradient id="p" x1="25%" y1="0%" x2="67%" y2="100%"><stop offset="0%" stop-color="#CCACB9"/><stop offset="33%" stop-color="#BE96AA"/><stop offset="66%" stop-color="#A47A92"/><stop offset="100%" stop-color="#866379"/></linearGradient>
+  </defs>
+<path d="M8.2 23C6.2 19.4 1.9 17.4.9 11.2.2 7.6 1.1 3.6 4.2 1.8 6.1.9 7.8 2.4 9.2 4.9 11.3 2.4 13.3.2 15.1 1.6c2.1 1.7 2.3 6.7 1 10.5-1.5 4.5-3.9 7.2-7.9 10.9Z" fill="url(#p)"/>
+<path d="M7.8 21.6c1.7-5.8 1.5-10.1 1.9-14.5-1.1 4.8-.3 9.1-1.9 14.5Z" fill="#D1A8B7" opacity="0.79"/>
+</svg>
