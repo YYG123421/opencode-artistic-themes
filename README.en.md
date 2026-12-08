@@ -34,7 +34,7 @@ All four gallery images are captures of the themes running in OpenCode Desktop. 
 
 ## Download and install
 
-The collection’s first release, **v1.0.0**, is in preparation. When published, its **Assets** section will contain both Windows ZIPs and the `SHA256SUMS.txt` checksum file.
+The collection’s first release, **v1.0.0**, is a draft in the private repository. Its **Assets** section contains both Windows ZIPs and the `SHA256SUMS.txt` checksum file.
 
 1. **Choose a theme.** Open [GitHub Releases](https://github.com/YYG123421/opencode-artistic-themes/releases). Under **Assets**, download the ZIP named above for your theme, or download both.
 2. **Extract and install.** In Windows File Explorer, right-click each ZIP, select **Extract All**, and double-click **Install.cmd** inside the extracted folder. Use separate folders and keep them for the included **Uninstall.cmd**.
@@ -44,4 +44,10 @@ The ZIPs include prebuilt plugins and install offline under a regular Windows ac
 
 ## Credits and licensing
 
-**YYG of YYG Design Studio** conceived the artwork, directed the design, and approved the final result. AI assisted with development and vector drawing. The original code is licensed under MIT. YYG’s decision on a public license for the original artwork is pending. The third-party notices identify the OpenCode interface and upstream materials. [Code license](LICENSE) · [Artwork rights](ARTWORK-LICENSE.md) · [Third-party notices](THIRD-PARTY-NOTICES.md)
+**YYG of YYG Design Studio** conceived the artwork, directed the design, and approved the final result. AI assisted with development and vector drawing.
+
+| What you want to use | Applicable terms |
+|---|---|
+| Original project code, build scripts and installers | MIT License. Keep the copyright and permission notices when distributing copies. [MIT license](LICENSE) |
+| Original Sakura Night and Obsidian Court drawings, including the original artwork in the banner and screenshots that YYG has the right to license | CC BY 4.0. Credit **YYG**, identify the source, link the license, and indicate any changes when sharing. [Artwork scope and credit examples](ARTWORK-LICENSE.md) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| OpenCode upstream code and color tokens, the native interface, third-party material and brand marks | Upstream and third-party materials retain their respective terms. Trademark rights in names and marks such as OpenCode and YYG Design Studio remain with their respective holders. [Third-party and brand notices](THIRD-PARTY-NOTICES.md) |

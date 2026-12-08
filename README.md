@@ -34,7 +34,7 @@
 
 ## 下载与安装
 
-合集首版 **v1.0.0** 正在准备。发布后，两个 Windows 安装包及校验文件 `SHA256SUMS.txt` 会列在同一版本的 **Assets** 下。
+合集首版 **v1.0.0** 目前保存在私有仓库的 Release 草稿中。两个 Windows 安装包及校验文件 `SHA256SUMS.txt` 位于该草稿的 **Assets** 下。
 
 1. **选一款主题。** 打开 [GitHub Releases](https://github.com/YYG123421/opencode-artistic-themes/releases)，在 **Assets** 中找到上方对应的 ZIP。想安装两款就分别下载。
 2. **解压并双击安装。** 在 Windows 资源管理器中右键 ZIP，选择 **全部解压**，再双击解压目录里的 **Install.cmd**。两款各用一个目录，保留目录即可在日后双击 **Uninstall.cmd** 卸载。
@@ -44,4 +44,10 @@
 
 ## 创作与许可
 
-**YYG Design Studio · YYG** 负责美术构思、设计指导和最终验收，代码开发与矢量绘制使用了 AI 辅助。原创代码采用 MIT。原创画稿的最终公开许可待 YYG 确认。OpenCode 界面和上游材料的归属详见第三方声明。[代码许可](LICENSE) · [美术权利说明](ARTWORK-LICENSE.md) · [第三方声明](THIRD-PARTY-NOTICES.md)
+**YYG Design Studio · YYG** 负责美术构思、设计指导和最终验收，代码开发与矢量绘制使用了 AI 辅助。
+
+| 你想使用的内容 | 适用许可 |
+|---|---|
+| 项目原创代码、构建与安装脚本 | MIT License。分发时保留版权和许可声明。[MIT 全文](LICENSE) |
+| 夜樱与王庭的原创画稿，以及横幅、截图中 YYG 有权授权的原创美术部分 | CC BY 4.0，署名 **YYG**。分享时注明作品来源，附许可链接，并说明所做改动。[美术范围与署名示例](ARTWORK-LICENSE.md) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| OpenCode 上游代码及配色材料、原生界面、第三方素材、品牌标识 | 上游与第三方材料分别遵循各自许可。OpenCode、YYG Design Studio 等名称与标识的商标权由各自权利人保留。[第三方与品牌声明](THIRD-PARTY-NOTICES.md) |
