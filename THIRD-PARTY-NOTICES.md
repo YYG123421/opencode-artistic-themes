@@ -4,7 +4,7 @@
 
 OpenCode supplies the desktop application, the GUI plugin API and the native theme picker. This is an independent community project by YYG. The integration calls the host-provided `@opencode/plugin/gui` module. The theme documents include native token identifiers and some OC-2 baseline token values/mappings, retained for syntax highlighting, diff colors and desktop compatibility. For the upstream material the notice is **Copyright (c) 2025 opencode**, MIT. The version-specific license is included in this distribution. [OpenCode 2.4.5 license](https://github.com/anomalyco/opencode/blob/v2.4.5/LICENSE) · [Included upstream notice](licenses/OpenCode-MIT.txt) · [GUI plugin documentation](https://opencode.ai/docs/build/plugins/gui/)
 
-OpenCode 的界面和标识属于上游。公开截图节选自实际客户端，仅用于展示主题的运行效果。截图中的原生按钮、文字标识及其他第三方元素保留各自权利；本项目的 CC 授权仅覆盖 YYG 有权许可的原创画面。OpenCode 名称用于标明适配软件，不表示官方合作或背书。
+OpenCode 的界面和标识属于上游。展示截图节选自实际客户端，用于说明主题的运行效果。截图中的原生按钮、文字标识及其他第三方元素保留各自权利。YYG 原创美术的最终许可待确认。文中的 OpenCode 名称用于标明适配软件。
 
 ## Artwork and references
 
